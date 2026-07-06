@@ -1,0 +1,188 @@
+/* ===========================================================
+   CHAPTER III
+=========================================================== */
+
+.projects{
+
+    background:var(--bg-projects);
+    width:100%;
+
+    margin-bottom:180px;
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ===========================================================
+   CONTAINER
+=========================================================== */
+
+.container{
+
+    width:min(1400px,92%);
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+/* ===========================================================
+   CONTENT
+=========================================================== */
+
+.content{
+
+    text-align:center;
+
+    margin-bottom:90px;
+
+}
+
+.chapter{
+
+    font-size:13px;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:var(--highlight);
+
+    opacity:.8;
+
+    margin-bottom:28px;
+
+}
+
+.title{
+
+    font-size:clamp(42px,4vw,64px);
+
+    color:var(--text);
+
+    font-weight:700;
+
+    line-height:1.1;
+
+}
+
+/* ===========================================================
+   FOLDER PLACEHOLDER
+=========================================================== */
+
+.folderContainer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.folder{
+
+    width:320px;
+
+    height:240px;
+
+    border-radius:24px;
+
+    background:linear-gradient(
+        180deg,
+        #522B5B,
+        #2B124C
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.35);
+
+}
+
+.folder:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.folderIcon{
+
+    font-size:90px;
+
+}
+
+.folderText{
+
+    margin-top:36px;
+
+    color:var(--highlight);
+
+    font-size:18px;
+
+    letter-spacing:1px;
+
+}
+
+/* ===========================================================
+   RESPONSIVE
+=========================================================== */
+
+@media(max-width:768px){
+
+    .projects{
+
+        padding:100px 0;
+
+    }
+
+    .content{
+
+        margin-bottom:60px;
+
+    }
+
+    .folder{
+
+        width:260px;
+
+        height:200px;
+
+    }
+
+    .folderIcon{
+
+        font-size:70px;
+
+    }
+
+}

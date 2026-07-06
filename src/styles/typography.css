@@ -1,0 +1,34 @@
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Sora", sans-serif;
+}
+
+/* Body */
+
+body,
+p,
+button,
+span {
+    font-family: "Inter", sans-serif;
+}
+
+/* Chapter Labels */
+
+.chapter {
+    font-family: "JetBrains Mono", monospace;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+.chapter {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 14px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--highlight);
+}

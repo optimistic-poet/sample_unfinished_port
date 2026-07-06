@@ -1,0 +1,67 @@
+/* ===========================================================
+   EPILOGUE
+=========================================================== */
+
+.ending{
+
+background:var(--bg-ending);
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.container{
+
+    width:min(900px,90%);
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.chapter{
+
+    font-size:13px;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:var(--highlight);
+
+    opacity:.8;
+
+    margin-bottom:40px;
+
+}
+
+.quote{
+
+    font-size:clamp(46px,5vw,72px);
+
+    line-height:1.2;
+
+    color:var(--text);
+
+    font-weight:700;
+
+}
+
+.footer{
+
+    margin-top:80px;
+
+    font-size:18px;
+
+    color:rgba(251,228,216,.65);
+
+    letter-spacing:1px;
+
+}

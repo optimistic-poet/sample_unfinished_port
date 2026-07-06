@@ -1,0 +1,243 @@
+/* ===========================================================
+   CHAPTER IV
+=========================================================== */
+
+.experience{
+
+    background:var(--bg-experience);
+    width:100%;
+
+    margin-bottom:180px;
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ===========================================================
+   CONTAINER
+=========================================================== */
+
+.container{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/* ===========================================================
+   CONTENT
+=========================================================== */
+
+.content{
+
+    text-align:center;
+
+    margin-bottom:90px;
+
+}
+
+.chapter{
+
+    font-size:13px;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:var(--highlight);
+
+    opacity:.8;
+
+    margin-bottom:28px;
+
+}
+
+.title{
+
+    font-size:clamp(42px,4vw,64px);
+
+    color:var(--text);
+
+    line-height:1.1;
+
+    font-weight:700;
+
+}
+
+/* ===========================================================
+   TIMELINE
+=========================================================== */
+
+.timeline{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:700px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/* Vertical Line */
+
+.line{
+
+    position:absolute;
+
+    top:0;
+
+    bottom:0;
+
+    width:2px;
+
+    background:rgba(255,255,255,.12);
+
+}
+
+/* Timeline Item */
+
+.item{
+
+    position:relative;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:90px 0;
+
+}
+
+/* Circle */
+
+.dot{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:var(--highlight);
+
+    z-index:2;
+
+}
+
+/* Card */
+
+.card{
+
+    margin-left:60px;
+
+    padding:26px 30px;
+
+    width:360px;
+
+    border-radius:22px;
+
+    background:rgba(43,18,76,.78);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.year{
+
+    color:var(--highlight);
+
+    font-size:14px;
+
+    letter-spacing:3px;
+
+    margin-bottom:12px;
+
+}
+
+.role{
+
+    font-size:24px;
+
+    color:var(--text);
+
+    font-weight:600;
+
+}
+
+.org{
+
+    margin-top:10px;
+
+    color:rgba(251,228,216,.75);
+
+    font-size:17px;
+
+}
+
+.desc{
+
+    margin-top:18px;
+
+    line-height:1.8;
+
+    color:rgba(251,228,216,.65);
+
+}
+
+/* ===========================================================
+   MOBILE
+=========================================================== */
+
+@media(max-width:768px){
+
+    .card{
+
+        width:100%;
+
+        margin-left:35px;
+
+    }
+
+    .item{
+
+        justify-content:flex-start;
+
+        padding-left:25px;
+
+    }
+
+}

@@ -1,0 +1,76 @@
+:root {
+
+  /* Colors */
+
+  --bg-primary: #190019;
+  --bg-secondary: #2B124C;
+
+  --surface: #522B5B;
+
+  --accent: #854F6C;
+
+  --highlight: #DFB6B2;
+
+  --text: #FBE4D8;
+
+  /* Radius */
+
+  --radius-lg: 18px;
+
+  /* Shadows */
+
+  --shadow-soft: 0px 10px 40px rgba(43,18,76,.35);
+
+  /* Animation */
+
+  --transition: .6s ease;
+
+}
+/* BACKGROUNDS */
+
+--bg-prologue: #1b0218;
+
+--bg-hero:
+linear-gradient(
+180deg,
+#1b0218 0%,
+#22031d 100%
+);
+
+--bg-skills:
+radial-gradient(
+circle at center,
+rgba(96,52,133,.25),
+transparent 60%
+),
+#180015;
+
+--bg-projects:
+radial-gradient(
+circle at top,
+rgba(133,86,196,.18),
+transparent 55%
+),
+#170012;
+
+--bg-experience:
+linear-gradient(
+180deg,
+#140011,
+#190018
+);
+
+--bg-contact:
+radial-gradient(
+circle at center,
+rgba(160,105,230,.15),
+transparent 70%
+),
+#180014;
+
+--bg-ending:
+linear-gradient(
+180deg,
+#12000e,
+#090008
+);

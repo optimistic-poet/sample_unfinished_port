@@ -1,0 +1,572 @@
+/* ===========================================================
+   CHAPTER I - HERO
+=========================================================== */
+
+.hero{
+
+
+    margin-bottom:180px;
+
+
+    width:100%;
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:var(--bg-hero);
+
+}
+
+/* ===========================================================
+   BACKGROUND GLOW
+=========================================================== */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+
+    height:700px;
+
+    right:-220px;
+
+    top:-220px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(133,79,108,.18),
+        transparent 70%
+    );
+
+    filter:blur(90px);
+
+    pointer-events:none;
+
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    left:-160px;
+
+    bottom:-180px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(82,43,91,.16),
+        transparent 70%
+    );
+
+    filter:blur(100px);
+
+    pointer-events:none;
+
+}
+
+/* ===========================================================
+   CONTAINER
+=========================================================== */
+
+.container{
+
+    width:min(1400px,92%);
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1.1fr 0.8fr;
+
+    align-items:center;
+
+    gap:20px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ===========================================================
+   LEFT SIDE
+=========================================================== */
+
+.content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    justify-content:center;
+
+    max-width:700px;
+
+    padding-top:4vh;
+
+}
+
+/* ===========================================================
+   CHAPTER
+=========================================================== */
+
+.chapter{
+
+    font-size:13px;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    color:var(--highlight);
+
+    opacity:.85;
+
+    margin-bottom:48px;
+
+}
+
+/* ===========================================================
+   NAME
+=========================================================== */
+
+.heading{
+
+    margin:0;
+
+    color:var(--text);
+
+    font-size:clamp(60px,7vw,92px);
+
+
+    line-height:.92;
+
+    font-weight:700;
+
+}
+
+.heading span{
+
+    display:block;
+
+}
+
+/* ===========================================================
+   ROLE
+=========================================================== */
+
+.role{
+
+    margin-top:36px;
+
+    color:var(--highlight);
+
+    font-size:30px;
+
+    font-weight:500;
+
+}
+
+/* ===========================================================
+   DESCRIPTION
+=========================================================== */
+
+.description{
+
+    margin-top:34px;
+
+    max-width:560px;
+
+    color:rgba(251,228,216,.82);
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+
+/* ===========================================================
+   RIGHT SIDE
+=========================================================== */
+
+.right{
+
+    position:relative;
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:flex-start;
+
+}
+
+/* ===========================================================
+   LANYARD POSITION
+=========================================================== */
+
+.lanyard{
+
+    position:absolute;
+
+    right:40px;
+
+    top:-150px;
+
+    transform:scale(.95);
+
+}
+/* ===========================================================
+   LANYARD COMPONENT
+=========================================================== */
+
+.lanyardContainer{
+
+    width:340px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+/* ===========================================================
+   ROPE
+=========================================================== */
+
+.rope{
+
+    width:4px;
+
+    height:140px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        to bottom,
+        rgba(255,255,255,.85),
+        rgba(255,255,255,.15)
+    );
+
+}
+
+/* ===========================================================
+   ID CARD
+=========================================================== */
+
+.idCard{
+
+    width:280px;
+
+    height:430px;
+
+    margin-top:-2px;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    background:#2B124C;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.35);
+
+    transition:.45s ease;
+
+}
+
+.idCard:hover{
+
+    transform:translateY(-10px);
+
+}
+
+/* ===========================================================
+   AVATAR
+=========================================================== */
+
+.avatar{
+
+    width:100%;
+
+    height:190px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        180deg,
+        #522B5B,
+        #2B124C
+    );
+
+}
+
+.avatar span{
+
+    font-size:82px;
+
+}
+
+/* ===========================================================
+   BODY
+=========================================================== */
+
+.cardBody{
+
+    padding:28px;
+
+}
+
+.cardName{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.cardRole{
+
+    margin-top:10px;
+
+    color:var(--highlight);
+
+    font-size:15px;
+
+}
+
+/* ===========================================================
+   DIVIDER
+=========================================================== */
+
+.divider{
+
+    width:100%;
+
+    height:1px;
+
+    margin:24px 0;
+
+    background:rgba(255,255,255,.08);
+
+}
+
+/* ===========================================================
+   TECH TAGS
+=========================================================== */
+
+.skills{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+.skills span{
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    background:#522B5B;
+
+    color:var(--text);
+
+    font-size:13px;
+
+}
+
+/* ===========================================================
+   FOOTER
+=========================================================== */
+
+.cardFooter{
+
+    margin-top:34px;
+
+    color:rgba(255,255,255,.55);
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+}
+
+/* ===========================================================
+   RESPONSIVE
+=========================================================== */
+
+@media(max-width:1200px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+        gap:100px;
+
+        padding-top:120px;
+
+    }
+
+    .content{
+
+        align-items:center;
+
+        text-align:center;
+
+        margin:auto;
+
+        padding-top:0;
+
+    }
+
+    .description{
+
+        margin-inline:auto;
+
+    }
+
+    .right{
+
+        justify-content:center;
+
+        align-items:center;
+
+    }
+
+    .lanyard{
+
+        position:relative;
+
+        top:auto;
+
+        right:auto;
+
+        transform:scale(.9);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero{
+
+        min-height:auto;
+
+        padding:120px 0;
+
+    }
+
+    .heading{
+
+        font-size:58px;
+
+    }
+
+    .role{
+
+        font-size:24px;
+
+    }
+
+    .description{
+
+        font-size:18px;
+
+        line-height:1.8;
+
+    }
+
+    .lanyardContainer{
+
+        width:300px;
+
+    }
+
+    .idCard{
+
+        width:250px;
+
+        height:390px;
+
+    }
+
+    .avatar{
+
+        height:170px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .container{
+
+        width:90%;
+
+    }
+
+    .heading{
+
+        font-size:48px;
+
+    }
+
+    .chapter{
+
+        letter-spacing:5px;
+
+    }
+
+    .description{
+
+        font-size:16px;
+
+    }
+
+}
