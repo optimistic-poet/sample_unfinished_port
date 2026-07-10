@@ -1,38 +1,26 @@
-import styles from "./Hero.module.css";
+import { useMemo } from 'react';
+import Lanyard from './reactbits/Lanyard';
+import { generateFrontCardImage, generateBackCardImage } from './cardImages';
 
 function HeroLanyard() {
+  const images = useMemo(() => {
+    if (typeof window === 'undefined') return { front: null, back: null };
+    return {
+      front: generateFrontCardImage(),
+      back: generateBackCardImage(),
+    };
+  }, []);
+
   return (
-    <div className={styles.lanyardContainer}>
-      <div className={styles.rope}></div>
-
-      <div className={styles.idCard}>
-        <div className={styles.avatar}>
-          <span>👩🏻</span>
-        </div>
-
-        <div className={styles.cardBody}>
-          <p className={styles.cardName}>
-            YASHI SINGH
-          </p>
-
-          <p className={styles.cardRole}>
-            AI / ML ENGINEER
-          </p>
-
-          <div className={styles.divider}></div>
-
-          <div className={styles.skills}>
-            <span>Python</span>
-            <span>React</span>
-            <span>ML</span>
-          </div>
-
-          <div className={styles.cardFooter}>
-            JIIT NOIDA
-          </div>
-        </div>
-      </div>
-    </div>
+    <Lanyard
+      position={[0, 0, 16]}
+      gravity={[0, -40, 0]}
+      fov={22}
+      frontImage={images.front}
+      backImage={images.back}
+      imageFit="cover"
+      lanyardWidth={1}
+    />
   );
 }
 

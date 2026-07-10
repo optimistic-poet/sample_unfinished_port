@@ -3,11 +3,12 @@
 =========================================================== */
 
 .skills{
+    scroll-margin-top:70px;
     background:var(--bg-skills);
     width:100%;
     min-height:90vh;
 
-    margin-bottom:180px;
+    margin-bottom:100px;
 
     display:flex;
     justify-content:center;
@@ -43,13 +44,13 @@
 
     text-align:center;
 
-    margin-bottom:90px;
+    margin-bottom:70px;
 
 }
 
 .chapter{
 
-    font-size:13px;
+    font-size:14px;
 
     letter-spacing:8px;
 
@@ -103,13 +104,13 @@
 
     align-items:center;
 
-    gap:12px;
+    justify-content:center;
 
     padding:14px 24px;
 
     border-radius:999px;
 
-    background:rgba(43,18,76,.78);
+    background:rgba(15,40,71,.78);
 
     border:1px solid rgba(255,255,255,.08);
 
@@ -124,18 +125,8 @@
 .bubble:hover{
 
     transform:translateY(-6px);
-
-    border-color:rgba(223,182,178,.3);
-
-}
-
-.logo{
-
-    width:24px;
-
-    height:24px;
-
-    object-fit:contain;
+    border-color:rgba(255,107,107,.3);
+    box-shadow:0 0 24px rgba(45,212,191,.25);
 
 }
 
@@ -147,6 +138,16 @@
 
     font-weight:500;
 
+}
+
+/* ===========================================================
+   LOGO LOOP
+=========================================================== */
+
+.logoLoopWrapper{
+    width:100%;
+    margin-top:50px;
+    overflow:hidden;
 }
 
 /* ===========================================================

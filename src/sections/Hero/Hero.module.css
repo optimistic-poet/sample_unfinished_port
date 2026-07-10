@@ -4,8 +4,9 @@
 
 .hero{
 
+    scroll-margin-top:70px;
 
-    margin-bottom:180px;
+    margin-bottom:100px;
 
 
     width:100%;
@@ -48,13 +49,15 @@
 
     background:radial-gradient(
         circle,
-        rgba(133,79,108,.18),
+        rgba(255,107,107,.15),
         transparent 70%
     );
 
     filter:blur(90px);
 
     pointer-events:none;
+
+    animation:glowDrift 20s ease-in-out infinite alternate;
 
 }
 
@@ -76,7 +79,7 @@
 
     background:radial-gradient(
         circle,
-        rgba(82,43,91,.16),
+        rgba(45,212,191,.12),
         transparent 70%
     );
 
@@ -84,6 +87,13 @@
 
     pointer-events:none;
 
+    animation:glowDrift 25s ease-in-out infinite alternate-reverse;
+
+}
+
+@keyframes glowDrift{
+    0%{ transform:translate(0,0) scale(1); }
+    100%{ transform:translate(30px,-20px) scale(1.1); }
 }
 
 /* ===========================================================
@@ -136,7 +146,7 @@
 
 .chapter{
 
-    font-size:13px;
+    font-size:14px;
 
     letter-spacing:8px;
 
@@ -181,7 +191,7 @@
 
 .role{
 
-    margin-top:36px;
+    margin-top:28px;
 
     color:var(--highlight);
 
@@ -197,15 +207,15 @@
 
 .description{
 
-    margin-top:34px;
+    margin-top:24px;
 
     max-width:560px;
 
-    color:rgba(251,228,216,.82);
+    color:rgba(232,240,248,.82);
 
     font-size:20px;
 
-    line-height:2;
+    line-height:1.8;
 
 }
 
@@ -225,214 +235,37 @@
 
     align-items:flex-start;
 
+    overflow:visible;
+
+}
+
+.right :global(.lanyard-wrapper){
+  width:800px;
+  max-width:none;
+  height:90vh;
+  transform:translateX(-15%);
 }
 
 /* ===========================================================
-   LANYARD POSITION
+   SCROLL INDICATOR
 =========================================================== */
 
-.lanyard{
-
+.scrollIndicator{
     position:absolute;
-
-    right:40px;
-
-    top:-150px;
-
-    transform:scale(.95);
-
-}
-/* ===========================================================
-   LANYARD COMPONENT
-=========================================================== */
-
-.lanyardContainer{
-
-    width:340px;
-
-    display:flex;
-
-    flex-direction:column;
-
-    align-items:center;
-
-    position:relative;
-
-}
-
-/* ===========================================================
-   ROPE
-=========================================================== */
-
-.rope{
-
-    width:4px;
-
-    height:140px;
-
-    border-radius:999px;
-
-    background:linear-gradient(
-        to bottom,
-        rgba(255,255,255,.85),
-        rgba(255,255,255,.15)
-    );
-
-}
-
-/* ===========================================================
-   ID CARD
-=========================================================== */
-
-.idCard{
-
-    width:280px;
-
-    height:430px;
-
-    margin-top:-2px;
-
-    border-radius:30px;
-
-    overflow:hidden;
-
-    background:#2B124C;
-
-    border:1px solid rgba(255,255,255,.08);
-
-    backdrop-filter:blur(18px);
-
-    box-shadow:
-        0 30px 80px rgba(0,0,0,.35);
-
-    transition:.45s ease;
-
-}
-
-.idCard:hover{
-
-    transform:translateY(-10px);
-
-}
-
-/* ===========================================================
-   AVATAR
-=========================================================== */
-
-.avatar{
-
-    width:100%;
-
-    height:190px;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    background:linear-gradient(
-        180deg,
-        #522B5B,
-        #2B124C
-    );
-
-}
-
-.avatar span{
-
-    font-size:82px;
-
-}
-
-/* ===========================================================
-   BODY
-=========================================================== */
-
-.cardBody{
-
-    padding:28px;
-
-}
-
-.cardName{
-
-    font-size:24px;
-
-    font-weight:700;
-
-    color:var(--text);
-
-}
-
-.cardRole{
-
-    margin-top:10px;
-
+    bottom:32px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:3;
     color:var(--highlight);
-
-    font-size:15px;
-
+    font-size:24px;
+    opacity:.5;
+    animation:breathe 2.4s ease-in-out infinite;
+    pointer-events:none;
 }
 
-/* ===========================================================
-   DIVIDER
-=========================================================== */
-
-.divider{
-
-    width:100%;
-
-    height:1px;
-
-    margin:24px 0;
-
-    background:rgba(255,255,255,.08);
-
-}
-
-/* ===========================================================
-   TECH TAGS
-=========================================================== */
-
-.skills{
-
-    display:flex;
-
-    flex-wrap:wrap;
-
-    gap:10px;
-
-}
-
-.skills span{
-
-    padding:8px 14px;
-
-    border-radius:999px;
-
-    background:#522B5B;
-
-    color:var(--text);
-
-    font-size:13px;
-
-}
-
-/* ===========================================================
-   FOOTER
-=========================================================== */
-
-.cardFooter{
-
-    margin-top:34px;
-
-    color:rgba(255,255,255,.55);
-
-    font-size:13px;
-
-    letter-spacing:2px;
-
+@keyframes breathe{
+    0%,100%{ opacity:.3; transform:translateX(-50%) translateY(0); }
+    50%{ opacity:.7; transform:translateX(-50%) translateY(6px); }
 }
 
 /* ===========================================================
@@ -471,27 +304,42 @@
 
     .right{
 
+        position:relative;
+
+        overflow:visible;
+
+        display:flex;
+
         justify-content:center;
 
         align-items:center;
 
     }
 
-    .lanyard{
-
-        position:relative;
-
-        top:auto;
-
-        right:auto;
-
-        transform:scale(.9);
-
+    .right :global(.lanyard-wrapper){
+      max-width:400px;
+      width:100%;
+      height:60vh;
+      transform:none;
     }
 
 }
 
 @media(max-width:768px){
+
+    .right :global(.lanyard-wrapper){
+      max-width:350px;
+      width:100%;
+      height:50vh;
+      transform:none;
+    }
+
+    .right{
+      overflow:visible;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
 
     .hero{
 
@@ -518,26 +366,6 @@
         font-size:18px;
 
         line-height:1.8;
-
-    }
-
-    .lanyardContainer{
-
-        width:300px;
-
-    }
-
-    .idCard{
-
-        width:250px;
-
-        height:390px;
-
-    }
-
-    .avatar{
-
-        height:170px;
 
     }
 

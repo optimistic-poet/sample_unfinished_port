@@ -9,9 +9,9 @@ function EndingContent() {
       </p>
 
       <h2 className={styles.quote}>
-        Every story has a beginning.
+        &ldquo;Every story has a beginning.
         <br />
-        I hope this is where ours starts.
+        I hope this is where ours starts.&rdquo;
       </h2>
 
       <p className={styles.footer}>

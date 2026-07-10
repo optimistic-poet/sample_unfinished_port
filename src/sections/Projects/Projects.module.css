@@ -3,11 +3,11 @@
 =========================================================== */
 
 .projects{
-
+    scroll-margin-top:70px;
     background:var(--bg-projects);
     width:100%;
 
-    margin-bottom:180px;
+    margin-bottom:100px;
     min-height:100vh;
 
     display:flex;
@@ -50,13 +50,13 @@
 
     text-align:center;
 
-    margin-bottom:90px;
+    margin-bottom:130px;
 
 }
 
 .chapter{
 
-    font-size:13px;
+    font-size:14px;
 
     letter-spacing:8px;
 
@@ -83,74 +83,166 @@
 }
 
 /* ===========================================================
-   FOLDER PLACEHOLDER
+   FOLDER
 =========================================================== */
 
-.folderContainer{
-
+.folderWrapper{
     display:flex;
-
     flex-direction:column;
-
     align-items:center;
-
-    justify-content:center;
-
+    gap:90px;
+    animation:folderFloat 4s ease-in-out infinite;
 }
 
-.folder{
+@keyframes folderFloat{
+    0%,100%{ transform:translateY(0); }
+    50%{ transform:translateY(-8px); }
+}
 
-    width:320px;
-
-    height:240px;
-
-    border-radius:24px;
-
-    background:linear-gradient(
-        180deg,
-        #522B5B,
-        #2B124C
-    );
-
-    border:1px solid rgba(255,255,255,.08);
-
+.customFolder{
     display:flex;
-
     justify-content:center;
-
-    align-items:center;
-
-    cursor:pointer;
-
-    transition:.4s;
-
-    box-shadow:
-        0 20px 60px rgba(0,0,0,.35);
-
-}
-
-.folder:hover{
-
-    transform:translateY(-10px);
-
-}
-
-.folderIcon{
-
-    font-size:90px;
-
 }
 
 .folderText{
-
-    margin-top:36px;
-
     color:var(--highlight);
-
-    font-size:18px;
-
+    font-size:15px;
     letter-spacing:1px;
+    opacity:.7;
+}
 
+/* Paper Items */
+
+.paperContent{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:8px;
+    cursor:pointer;
+    text-align:center;
+    gap:4px;
+}
+
+.paperTitle{
+    font-size:11px;
+    font-weight:700;
+    color:#0F2847;
+    line-height:1.2;
+}
+
+.paperSub{
+    font-size:8px;
+    color:rgba(15,40,71,.7);
+    line-height:1.2;
+}
+
+/* Overlay & Modal */
+
+.overlay{
+    position:fixed;
+    inset:0;
+    z-index:999;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(6px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.modal{
+    background:var(--bg-secondary);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:24px;
+    padding:48px 52px;
+    max-width:680px;
+    width:100%;
+    position:relative;
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+.closeBtn{
+    position:absolute;
+    top:16px;
+    right:16px;
+    background:rgba(255,255,255,.08);
+    border:none;
+    color:var(--text);
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    font-size:16px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.2s;
+}
+
+.closeBtn:hover{
+    background:rgba(255,255,255,.15);
+}
+
+.modalTitle{
+    font-size:32px;
+    font-weight:700;
+    color:var(--text);
+    margin-bottom:12px;
+}
+
+.modalSub{
+    font-size:18px;
+    color:var(--highlight);
+    margin-bottom:32px;
+}
+
+.modalTech{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:32px;
+}
+
+.techTag{
+    padding:8px 18px;
+    border-radius:999px;
+    background:var(--surface);
+    color:var(--text);
+    font-size:14px;
+    font-family:"Inter",sans-serif;
+}
+
+.modalDesc{
+    font-size:17px;
+    line-height:1.9;
+    color:rgba(232,240,248,.85);
+    margin-bottom:36px;
+}
+
+.modalLinks{
+    display:flex;
+    gap:20px;
+}
+
+.modalLink{
+    padding:12px 24px;
+    border-radius:12px;
+    background:var(--surface);
+    color:var(--highlight);
+    font-size:15px;
+    font-weight:500;
+    text-decoration:none;
+    transition:.3s;
+    border:1px solid transparent;
+}
+
+.modalLink:hover{
+    border-color:var(--highlight);
+    background:transparent;
 }
 
 /* ===========================================================
@@ -171,18 +263,12 @@
 
     }
 
-    .folder{
-
-        width:260px;
-
-        height:200px;
-
+    .modal{
+        padding:28px;
     }
 
-    .folderIcon{
-
-        font-size:70px;
-
+    .modalTitle{
+        font-size:22px;
     }
 
 }

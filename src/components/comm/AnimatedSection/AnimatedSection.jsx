@@ -7,21 +7,21 @@ function AnimatedSection({ children }) {
       className={styles.section}
       initial={{
         opacity:0,
-y:120,
-scale:.96
+        y:120,
+        scale:.95
       }}
       whileInView={{
         opacity:1,
-y:0,
-scale:1
+        y:0,
+        scale:1
       }}
       viewport={{
         once: true,
-        amount: 0.3,
+        amount: 0.15,
       }}
       transition={{
-        duration: 1,
-        ease: "easeOut",
+        duration: 1.4,
+        ease: [0.2, 0.6, 0.3, 1],
       }}
     >
       {children}

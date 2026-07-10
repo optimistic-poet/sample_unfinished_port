@@ -20,6 +20,10 @@ function Hero() {
         </div>
 
       </div>
+
+      <div className={styles.scrollIndicator}>
+        <span>↓</span>
+      </div>
     </section>
     </AnimatedSection>
   );

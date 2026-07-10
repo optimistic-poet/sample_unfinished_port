@@ -3,7 +3,7 @@
 =========================================================== */
 
 .ending{
-
+    scroll-margin-top:70px;
 background:var(--bg-ending);
 
     width:100%;
@@ -28,7 +28,7 @@ background:var(--bg-ending);
 
 .chapter{
 
-    font-size:13px;
+    font-size:14px;
 
     letter-spacing:8px;
 
@@ -60,7 +60,7 @@ background:var(--bg-ending);
 
     font-size:18px;
 
-    color:rgba(251,228,216,.65);
+    color:rgba(232,240,248,.65);
 
     letter-spacing:1px;
 

@@ -14,7 +14,7 @@ function Intro({ onBegin }) {
 
     const secondTimer = setTimeout(() => {
       setShowButton(true);
-    }, 3000);
+    }, 4000);
 
     return () => {
       clearTimeout(firstTimer);
@@ -25,13 +25,14 @@ function Intro({ onBegin }) {
   return (
     <section className="min-h-screen flex items-center">
       <Container>
-        <div className="max-w-[760px] -translate-y-16">
+        <div className="max-w-[760px] mx-auto text-center">
 
           <IntroContent
             title={introStages[currentStage].title}
             subtitle={introStages[currentStage].subtitle}
           />
 
+         {showButton && (
          <button
   onClick={() => {
     console.log("Button clicked");
@@ -46,6 +47,8 @@ function Intro({ onBegin }) {
   }}
   className="
     mt-20
+    mx-auto
+    block
     text-lg
     text-[var(--highlight)]
     hover:translate-x-2
@@ -55,6 +58,7 @@ function Intro({ onBegin }) {
 >
   Begin Journey →
 </button>
+)}
 
         </div>
       </Container>

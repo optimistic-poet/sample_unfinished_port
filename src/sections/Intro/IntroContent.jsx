@@ -8,7 +8,7 @@ function IntroContent({ title, subtitle }) {
       variants={fadeUp}
       initial="hidden"
       animate="visible"
-      className="chapter text-[var(--highlight)] mb-8"
+      className="chapter text-[var(--highlight)] mb-8 text-center"
     >
       PROLOGUE
     </motion.p>
@@ -27,12 +27,13 @@ function IntroContent({ title, subtitle }) {
           font-bold
           leading-[1.05]
           tracking-tight
+          text-center
           text-[var(--text)]
         "
       >
-        {title}
+        &ldquo;{title}
         <br />
-        {subtitle}
+        {subtitle}&rdquo;
       </motion.h1>
     </AnimatePresence>
   </>

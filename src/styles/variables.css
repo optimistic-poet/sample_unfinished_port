@@ -2,16 +2,16 @@
 
   /* Colors */
 
-  --bg-primary: #190019;
-  --bg-secondary: #2B124C;
+  --bg-primary: #0A1628;
+  --bg-secondary: #0F2847;
 
-  --surface: #522B5B;
+  --surface: #1A3A5C;
 
-  --accent: #854F6C;
+  --accent: #2DD4BF;
 
-  --highlight: #DFB6B2;
+  --highlight: #FF6B6B;
 
-  --text: #FBE4D8;
+  --text: #E8F0F8;
 
   /* Radius */
 
@@ -19,58 +19,59 @@
 
   /* Shadows */
 
-  --shadow-soft: 0px 10px 40px rgba(43,18,76,.35);
+  --shadow-soft: 0px 10px 40px rgba(15,40,71,.5);
 
   /* Animation */
 
   --transition: .6s ease;
 
+  /* BACKGROUNDS */
+
+  --bg-prologue: #0A1628;
+
+  --bg-hero:
+  linear-gradient(
+  180deg,
+  #0C1E36 0%,
+  #0A1628 100%
+  );
+
+  --bg-skills:
+  radial-gradient(
+  circle at center,
+  rgba(45,212,191,.15),
+  transparent 60%
+  ),
+  #071422;
+
+  --bg-projects:
+  radial-gradient(
+  circle at top,
+  rgba(15,40,71,.3),
+  transparent 55%
+  ),
+  #071422;
+
+  --bg-experience:
+  linear-gradient(
+  180deg,
+  #071422,
+  #0A1628
+  );
+
+  --bg-contact:
+  radial-gradient(
+  circle at center,
+  rgba(255,107,107,.1),
+  transparent 70%
+  ),
+  #0A1628;
+
+  --bg-ending:
+  linear-gradient(
+  180deg,
+  #071422,
+  #040D1A
+  );
+
 }
-/* BACKGROUNDS */
-
---bg-prologue: #1b0218;
-
---bg-hero:
-linear-gradient(
-180deg,
-#1b0218 0%,
-#22031d 100%
-);
-
---bg-skills:
-radial-gradient(
-circle at center,
-rgba(96,52,133,.25),
-transparent 60%
-),
-#180015;
-
---bg-projects:
-radial-gradient(
-circle at top,
-rgba(133,86,196,.18),
-transparent 55%
-),
-#170012;
-
---bg-experience:
-linear-gradient(
-180deg,
-#140011,
-#190018
-);
-
---bg-contact:
-radial-gradient(
-circle at center,
-rgba(160,105,230,.15),
-transparent 70%
-),
-#180014;
-
---bg-ending:
-linear-gradient(
-180deg,
-#12000e,
-#090008
-);
